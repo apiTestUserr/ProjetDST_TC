@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on darwin)" generated="2026-01-16T04:28:01.662965" rpa="false" schemaversion="5">
+<suite id="s1" name="Purchase Test Suite" source="/Users/amirabenahmed/Documents/Trainings/ITTEST/Autosight/RobotFramework/ShopIn/tests/purchase_test_suite.robot">
+<test id="s1-t1" name="Purchase an existing Product" line="10">
+<kw name="access to URL" owner="home_page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-16T04:28:01.803383" level="INFO">Opening browser 'Chrome' to base url 'https://shop-in.ovh/'.</msg>
+<arg>${URL}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-16T04:28:01.803237" elapsed="7.437830"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-16T04:28:09.243863" elapsed="0.796857"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-01-16T04:28:10.043543" elapsed="0.006131"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-16T04:28:15.053731" level="INFO">Slept 5 seconds.</msg>
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-16T04:28:10.049973" elapsed="5.005179"/>
+</kw>
+<arg>https://shop-in.ovh/</arg>
+<status status="PASS" start="2026-01-16T04:28:01.802741" elapsed="13.253930"/>
+</kw>
+<kw name=" Access To Menu By Name" owner="home_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-16T04:28:15.066808" level="INFO">Clicking element 'xpath://ul[@id='menu-main-menu']//a[normalize-space()='Contact']'.</msg>
+<arg>xpath:${MAIN_MENU.format(${MENU_NAME})}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-16T04:28:15.061207" elapsed="2.115019"/>
+</kw>
+<arg>'Contact'</arg>
+<status status="PASS" start="2026-01-16T04:28:15.059890" elapsed="2.116436"/>
+</kw>
+<status status="PASS" start="2026-01-16T04:28:01.802321" elapsed="15.374327"/>
+</test>
+<status status="PASS" start="2026-01-16T04:28:01.663688" elapsed="15.513467"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Purchase Test Suite" id="s1" pass="1" fail="0" skip="0">Purchase Test Suite</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
